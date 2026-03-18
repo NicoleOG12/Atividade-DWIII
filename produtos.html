@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Produtos</h1>
+    <a href="/produtos/1">
+  <button>Ver Produto 1</button>
+</a>
+ <a href="/produtos/2">
+  <button>Ver Produto 2</button>
+</a>
+ <a href="/produtos/3">
+  <button>Ver Produto 3</button>
+</a>
+<button id="voltarBtn">Voltar</button>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  function voltar() {
+    window.history.back();
+  }
+  document.getElementById('voltarBtn').onclick = voltar;
+});
+</script>
+</body>
+
+
+</html>
