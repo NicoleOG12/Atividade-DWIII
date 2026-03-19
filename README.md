@@ -36,10 +36,12 @@ O principal objetivo foi compreender na prática como funciona a base de aplica�
 
 ## 🛠️ Tecnologias utilizadas
 
-* HTML5
-* CSS3
-* JavaScript
-* Node.js
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50"/>
+</p>
 
 ---
 
@@ -99,8 +101,7 @@ http://localhost:3000
 ---
 
 ## 👩‍💻 Desenvolvedoras
-
-* Nicole Oliveira Gonçalves
-* Stela dos Santos Montenegro
+  <li><a href="https://github.com/NicoleOG12" target="_blank" rel="noopener noreferrer">Nicole Oliveira Gonçalves</a></li>
+  <li><a href="https://github.com/stela-sm" target="_blank" rel="noopener noreferrer">Stela dos Santos Montenegro </a></li>
 
 ---
