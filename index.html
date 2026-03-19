@@ -1,34 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flora Lux</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
-    
-    <h1>HTML TESTE DE SERVIDOR</h1>
-    <a href="/produtos">
-        Ver Produtos
-    </a><br>
-    <a href="/quemsomos">
-        Quem somos
-    </a><br>
-    <a href="/perguntas">
-        Perguntas
-    </a><br>
-    <button id="voltarBtn">Voltar</button>
-    
+  <main class="layout">
+    <section class="left">
+      <h1>Flora Lux</h1>
+      <p class="tagline">Elegância em cada pétala</p>
 
+      <p class="desc">
+        Arranjos florais sofisticados criados para transformar momentos em experiências inesquecíveis.
+      </p>
 
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  function voltar() {
-    window.history.back();
-  }
-  document.getElementById('voltarBtn').onclick = voltar;
-});
-</script>
+      <nav class="menu">
+        <a href="/quemsomos">
+          <i data-lucide="user"></i>
+          Quem somos
+        </a>
+
+        <a href="/produtos">
+          <i data-lucide="flower"></i>
+          Produtos
+        </a>
+
+        <a href="/perguntas">
+          <i data-lucide="help-circle"></i>
+          Perguntas
+        </a>
+      </nav>
+    </section>
+
+    <section class="right">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946" alt="">
+    </section>
+  </main>
+
+  <script src="/js/script.js"></script>
 </body>
 </html>

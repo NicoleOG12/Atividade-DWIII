@@ -1,23 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flora Lux | Página não encontrada</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
 </head>
+
 <body>
-    <h1>404</h1>
-    <button id="voltarBtn">Voltar</button>
-    
+  <main class="layout">
+    <section class="left">
+      <h1>404</h1>
+      <p class="tagline">Página não encontrada</p>
 
+      <p class="desc">
+        Parece que você se perdeu no jardim... 🌿  
+        A página que você procura não existe ou foi movida.
+      </p>
+    </section>
 
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  function voltar() {
-    window.history.back();
-  }
-  document.getElementById('voltarBtn').onclick = voltar;
-});
-</script>
+    <section class="right">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946" alt="">
+    </section>
+  </main>
+
+  <button id="voltarBtn" class="back-btn">
+    <i data-lucide="arrow-left"></i>
+  </button>
+
+  <script src="/js/script.js"></script>
 </body>
 </html>
